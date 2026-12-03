@@ -489,3 +489,31 @@ body { font-size: 17px; line-height: 1.72; }
 .national-breed-list strong { margin-bottom: 7px; font: 400 18px/1.25 var(--serif); }
 .national-breed-list span { color: var(--muted); font-size: 14px; line-height: 1.6; }
 @media (max-width: 760px) { .national-breed-list { grid-template-columns: 1fr; } .breed-group-heading { padding: 18px; } }
+
+
+/* Дополнительные иллюстрации и уточнение кадрирования */
+.feature-speed-grid { grid-template-columns: minmax(0, 1fr) 270px; gap: 38px; }
+.speed-meme-photo { width: 100%; transform: rotate(2deg); }
+.speed-meme-photo .photo-mat { aspect-ratio: 4 / 5; }
+.speed-meme-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 28%; }
+.care-card { padding-top: 25px; }
+.care-doodle { display: block; width: 120px; height: 88px; margin: 3px 0 9px; color: var(--pink-deep); overflow: visible; }
+.breed-card-image { height: 250px; object-position: center top; }
+.feature-health .tip-strip { width: calc(100% - 308px); grid-template-columns: 1fr; gap: 8px; }
+.feature-health .tip-strip p { max-width: none; }
+@media (max-width: 760px) { .feature-speed-grid { grid-template-columns: 1fr; gap: 22px; } .speed-meme-photo { width: min(260px, 75%); justify-self: center; } .breed-card-image { height: 215px; object-position: center top; } .feature-health .tip-strip { width: 100%; } }
+
+
+/* Единый стиль иллюстраций в карточках ухода */
+.care-card .care-doodle {
+  display: block;
+  width: 116px;
+  height: 88px;
+  margin: 12px 0 7px;
+  object-fit: contain;
+  object-position: left center;
+  color: var(--ink);
+}
+
+/* Иллюстрации ухода: прозрачный фон, цвет текста карточек */
+.care-card .care-doodle { background: transparent; }
